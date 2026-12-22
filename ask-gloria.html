@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Gloria — Allied Glory Technology Limited</title>
+<style>body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;margin:0;background:#f4f7f5;color:#17352c}.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}.ai{display:inline-block;background:#0f5c4d;color:#fff;border-radius:4px;padding:3px 10px;font-size:13px}h1{font-size:34px;margin:14px 0 6px}.card{background:#fff;border-radius:16px;padding:24px;margin:18px 0;box-shadow:0 4px 18px rgba(0,0,0,.06)}.btn{display:inline-block;background:#0f5c4d;color:#fff!important;padding:16px 30px;border-radius:999px;font-weight:700;text-decoration:none;font-size:18px}.btn[disabled]{opacity:.4;pointer-events:none}.q{display:inline-block;border:1px solid #0f5c4d;color:#0f5c4d;border-radius:999px;padding:8px 16px;margin:4px;text-decoration:none}label{display:block;margin:14px 0;line-height:1.5}small{color:#5a6f66}</style></head>
+<body><div class="wrap">
+<span class="ai">AI assistant · AI 助理 · Asistente de IA</span>
+<h1 id="title">Ask Gloria · 问 Gloria</h1>
+<p id="sub">Gloria is our AI assistant. English / Español / 中文. A real person can take over at any time.<br>Gloria 是我们的 AI 助理，真人随时接管。</p>
+
+<div class="card" id="agri">
+<h2>水肥咨询 · Crop nutrition</h2>
+<p>香港滙朗桶装液体水溶肥，中国代工。一桶含氮磷钾、植物源氨基酸、有机质与单一枯草芽孢杆菌，改土促根壮苗。先寄样同地对照，再谈经销。</p>
+<p><small>Gloria 只报桶标保证值与已核方案，不承诺增产。价格与正式报价转真人：<a href="mailto:info@alliedglory.com.hk">info@alliedglory.com.hk</a></small></p>
+<p><a class="q" href="https://172-104-171-204.sslip.io/">成分？ What's inside?</a>
+<a class="q" href="https://172-104-171-204.sslip.io/">用量？ How to use?</a>
+<a class="q" href="https://172-104-171-204.sslip.io/">寄样对照？ Sample trial?</a></p>
+<p><a class="btn" href="https://172-104-171-204.sslip.io/">开始视频咨询 · Start</a></p>
+</div>
+
+<div class="card" id="trade" hidden>
+<h2>Trade enquiry · 贸易询盘接待</h2>
+<p>For trade customers only (importer / distributor / OEM partner). No retail sales.<br>只接待贸易客户，不做零售。价格、条款与合作细节一律转真人，邮箱留痕：<a href="mailto:info@alliedglory.com.hk">info@alliedglory.com.hk</a></p>
+<label><input type="checkbox" id="gate"> 我是贸易客户（进口商/经销商/代工合作方），且已满当地法定年龄。I am a trade customer and of legal age in my market.</label>
+<p><a class="btn" id="tradeBtn" href="https://172-104-171-204.sslip.io/" disabled>Talk to Gloria · 开始询盘</a></p>
+</div>
+
+<p><small>Allied Glory Technology Limited · 匯朗科技有限公司 · <a href="index.html">Home</a> · <a href="fertilizer.html">Green Origin PBA</a></small></p>
+</div>
+<script>
+var scene=new URLSearchParams(location.search).get('scene');
+if(scene==='trade'){document.getElementById('agri').hidden=true;document.getElementById('trade').hidden=false;
+document.getElementById('title').textContent='Trade enquiry · 贸易询盘';
+var g=document.getElementById('gate'),b=document.getElementById('tradeBtn');
+g.addEventListener('change',function(){if(g.checked){b.removeAttribute('disabled')}else{b.setAttribute('disabled','')}});}
+</script></body></html>
